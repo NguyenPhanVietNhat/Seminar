@@ -1,0 +1,32 @@
+# -----------------------------------------------------------------
+# THU MUC MOI TRUONG AO (TUYET DOI PHAI BO QUA)
+# -----------------------------------------------------------------
+venv/
+.venv/
+env/
+.env/
+
+# -----------------------------------------------------------------
+# FILE RAC DO PYTHON TAO RA
+# -----------------------------------------------------------------
+__pycache__/
+*.pyc
+
+# File cache cua Streamlit
+.streamlit/cache/
+
+# -----------------------------------------------------------------
+# FILE DATABASE va LOG
+# -----------------------------------------------------------------
+# Bo qua file database (neu ban khong muon chia se du lieu mau)
+sentiment.db
+
+# File log chung
+*.log
+
+# -----------------------------------------------------------------
+# FILE HANG NANG NHUNG KHONG DUNG DEN
+# -----------------------------------------------------------------
+# Neu ban tai mo hinh ve va luu vao thu muc (chac chan bo qua)
+/models/
+/data/
